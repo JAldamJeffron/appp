@@ -1,0 +1,54 @@
+{
+  "video": "uploads\\4fada9616717413e81d26b1ed19d4d36_athlete.mp4",
+  "fps": 25.0,
+  "frames": 264,
+  "exercise": "pushup",
+  "age_range": "18-29",
+  "gender": "male",
+  "reps_estimate": 8,
+  "tamper_alerts": [
+    [
+      "frame_freeze",
+      "low_mean_optical_flow",
+      0.4449328127542906
+    ]
+  ],
+  "stat_alerts": [],
+  "spike_alerts": [],
+  "all_alerts": [
+    [
+      "frame_freeze",
+      "low_mean_optical_flow",
+      0.4449328127542906
+    ]
+  ],
+  "verdict": "FAKE",
+  "confidence": 0.8,
+  "reasons": [
+    "tampering detected: frame_freeze"
+  ],
+  "summary": {
+    "disp_mean": 2.3410549568326595,
+    "disp_std": 1.3601726346946474,
+    "left_elbow_angle_mean": 147.5405162995871,
+    "left_elbow_vel_std": 245.46221256249885,
+    "left_elbow_jerk_mean": 12.277062146210069,
+    "right_elbow_angle_mean": 111.62756553497987,
+    "right_elbow_vel_std": 50.12651045307364,
+    "right_elbow_jerk_mean": -43.40851285759848,
+    "left_knee_angle_mean": 163.5351208067908,
+    "left_knee_vel_std": 84.04987500426246,
+    "left_knee_jerk_mean": 56.68394090946425,
+    "right_knee_angle_mean": 174.01365921049506,
+    "right_knee_vel_std": 28.473548737771562,
+    "right_knee_jerk_mean": 14.849635712156255,
+    "shoulder_torso_angle_mean": 171.53106768282228,
+    "shoulder_torso_vel_std": 27.350356582127866,
+    "shoulder_torso_jerk_mean": 26.260330623893783
+  },
+  "stat_meta": {
+    "iso_score": 0.12816374331313213,
+    "z_peak": 0.11776662921269931
+  },
+  "elapsed_sec": 48.506208181381226
+}

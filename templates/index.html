@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Fitness Coach</h1>
+        <form id="startForm">
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select><br><br>
+
+            <label for="exercise">Exercise:</label>
+            <select id="exercise" name="exercise">
+                <option value="pushups">Pushups</option>
+                <option value="squats">Squats</option>
+                <option value="crunches">Crunches</option>
+            </select><br><br>
+
+            <label for="duration">Duration (seconds):</label>
+            <input type="number" id="duration" name="duration" value="60" min="10" max="300"><br><br>
+
+            <button type="submit">Start Workout</button>
+        </form>
+        <div id="message"></div>
+    </div>
+    <script src="{{ url_for('static', filename='coach_voice.js') }}"></script>
+    <script>
+        document.getElementById('startForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const data = {
+                gender: formData.get('gender'),
+                exercise: formData.get('exercise'),
+                duration: parseInt(formData.get('duration'))
+            };
+            fetch('/start_test', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+            .then(response => response.json())
+            .then(result => {
+                if (result.ok) {
+                    window.location.href = '/workout';
+                } else {
+                    document.getElementById('message').innerText = result.error;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

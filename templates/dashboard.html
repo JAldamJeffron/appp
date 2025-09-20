@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Workout History</h1>
+        <table>
+            <tr>
+                <th>DateTime</th>
+                <th>Gender</th>
+                <th>Exercise</th>
+                <th>Reps</th>
+                <th>Duration</th>
+            </tr>
+            {% for row in rows %}
+            <tr>
+                <td>{{ row.DateTime }}</td>
+                <td>{{ row.Gender }}</td>
+                <td>{{ row.Exercise }}</td>
+                <td>{{ row.Reps }}</td>
+                <td>{{ row.DurationSec }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <br>
+        <a href="{{ url_for('index') }}">Home</a>
+    </div>
+</body>
+</html>

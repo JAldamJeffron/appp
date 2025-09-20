@@ -1,0 +1,40 @@
+{
+  "video": "uploads\\9c18c51c55744a4294fb9013a1cecb1e_sq.mp4",
+  "fps": 25.0,
+  "frames": 234,
+  "exercise": "squat",
+  "age_range": "18-29",
+  "gender": "male",
+  "reps_estimate": 16,
+  "tamper_alerts": [],
+  "stat_alerts": [],
+  "spike_alerts": [],
+  "all_alerts": [],
+  "verdict": "REAL",
+  "confidence": 0.0,
+  "reasons": [],
+  "summary": {
+    "disp_mean": 18.341515893795933,
+    "disp_std": 10.920496756858148,
+    "left_elbow_angle_mean": 159.63474697112903,
+    "left_elbow_vel_std": 429.29048159485615,
+    "left_elbow_jerk_mean": 535.8191730616063,
+    "right_elbow_angle_mean": 38.62783312511973,
+    "right_elbow_vel_std": 629.4532924090959,
+    "right_elbow_jerk_mean": 1087.8591029093845,
+    "left_knee_angle_mean": 117.57915360769462,
+    "left_knee_vel_std": 130.23811537416032,
+    "left_knee_jerk_mean": 6.165779752636326,
+    "right_knee_angle_mean": 130.25837987397603,
+    "right_knee_vel_std": 96.531080143787,
+    "right_knee_jerk_mean": 4.281796717803422,
+    "shoulder_torso_angle_mean": 128.4375047183257,
+    "shoulder_torso_vel_std": 102.49726037177564,
+    "shoulder_torso_jerk_mean": 15.446338401063056
+  },
+  "stat_meta": {
+    "iso_score": 0.12816374331313213,
+    "z_peak": 0.11776662921269952
+  },
+  "elapsed_sec": 180.5069146156311
+}

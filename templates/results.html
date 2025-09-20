@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Analysis Result</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #eef2f7; }
+    .container { max-width: 800px; margin-top: 50px; }
+    .card { border-radius: 1rem; padding: 20px; box-shadow: 0px 4px 15px rgba(0,0,0,0.1); }
+    .badge-real { background: #198754; }
+    .badge-fake { background: #dc3545; }
+    .badge-suspect { background: #ffc107; color: black; }
+    pre { background: #212529; color: #f8f9fa; padding: 15px; border-radius: 8px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h2 class="text-center mb-3">
+        Verdict:
+        {% if verdict == "REAL" %}
+          <span class="badge badge-real">REAL ✅</span>
+        {% elif verdict == "FAKE" %}
+          <span class="badge badge-fake">FAKE ❌</span>
+        {% else %}
+          <span class="badge badge-suspect">SUSPECT ⚠️</span>
+        {% endif %}
+      </h2>
+      <h5 class="text-center text-muted">Confidence: {{ confidence }}</h5>
+
+      {% if reasons %}
+        <h4 class="mt-4">Reasons:</h4>
+        <ul class="list-group mb-4">
+          {% for r in reasons %}
+            <li class="list-group-item">{{ r }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+
+      <h4>Detailed Report (JSON)</h4>
+      <pre>{{ report | tojson(indent=2) }}</pre>
+
+      <div class="text-center mt-4">
+        <a class="btn btn-secondary" href="/">🔄 Analyze Another Video</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
